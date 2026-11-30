@@ -1,7 +1,7 @@
 ! Title: uBlock Filters Plus
-! Checksum: gvorsrisiMLCUz52VuVJ3w
-! Version: 202611231952
-! Last modified: 2026-11-23 19:52 UTC
+! Checksum: GV-pDliKYnDxqAof27_9xA
+! Version: 202611302053
+! Last modified: 2026-11-30 20:53 UTC
 ! Expires: 1 day (update frequency)
 ! Homepage: https://laniksj.github.io/ubo-filters
 ! License: https://creativecommons.org/licenses/by-sa/4.0/
@@ -446,7 +446,6 @@ zone_id$important,subdocument,third-party,domain=pornhub.com|redtube.com|redtube
 ||paypal.com^*/api/log
 ||photorank.me/track/
 ||play.google.com/log?
-||plex2.com^
 ||popcash.net^
 ||popmyads.com^
 ||popundertotal.com^
