@@ -16945,7 +16945,6 @@ find-dvd.co.uk##.consent, #consent
 find.com.tr###KVK_Cerez
 findbolig.nu##.cookie
 findhs.codes###PrivacyAlert
-findicons.com##.navbar-qards
 findmcserver.com##.ant-notification
 findmypast.co.uk###skip-to-content-link + div > [style*="transform"], #skip-to-content-link ~ [style*="transform"]
 findmypast.com###appRoot > div > div > div

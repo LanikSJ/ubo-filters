@@ -1,9 +1,9 @@
-! Version: 202611231018
+! Version: 202611301105
 ! Title: Fanboy's Social Blocking List
-! Checksum: DYntfP3n5u46TYT16wDVpA
-! Last modified: 2026-11-23 10:18 UTC
+! Checksum: ZzhMmB8PtdkZoWspV5vdqw
+! Last modified: 2026-11-30 11:05 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 1391c24c1315d9e319fb658bdaac5cad89ddea1b
+! Commit: adf6da803b3634a8b3d418215ea17109860e428e
 ! *** easylist:template_header.txt ***
 !
 ! Please report any unblocked adverts or problems
@@ -668,7 +668,6 @@
 @@||enumizmatyczny.pl/modules/hifacebookconnect/$image
 @@||facebook.com^*/plugins/page.php?$domain=cieplikpodrozuje.pl|makulscy.com
 @@||fc-zenit.ru/local/templates/new_html/css/nav-social-2/$~third-party
-@@||findicons.com/files/icons/$~third-party
 @@||fontawesome.com^$generichide
 @@||gen.jut.su/jcdn/minify?charset=*/videojs-share.$script,stylesheet,domain=jut.su
 @@||github.com^$generichide
