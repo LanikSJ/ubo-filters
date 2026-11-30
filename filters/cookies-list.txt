@@ -1,7 +1,7 @@
 ! Title: I Don't Care About Cookies List
-! Checksum: VgYuS3QYdy7xcRjdmpgJ1A
-! Version: 202611231952
-! Last modified: 2026-11-23 19:52 UTC
+! Checksum: O2i8u3OwM0YlAGvRxSlwDQ
+! Version: 202611302052
+! Last modified: 2026-11-30 20:52 UTC
 ! Expires: 1 day (update frequency)
 ! Homepage: https://laniksj.github.io/ubo-filters
 ! License: https://opensource.org/licenses/MIT
@@ -14528,7 +14528,6 @@ allianzworldwidecare.com##.region-disclaimer
 allibo.com###ck_warn
 allnet-flat-vergleich-24.de###ax_consent_inform
 allobebe.fr##.cookies
-allomarie.fr##body > div:not([id]):not([class])
 alltombostad.se###pop_contact
 almacen-informatico.com###Informacion
 almaimotthona.hu##.aszfLayerText
@@ -15220,7 +15219,6 @@ bookgig.com##div[class^="__alertCookies"]
 booking-channel.com###sta-cookies ~ div[class*="tpl-cookies"]
 booksy.com###page > footer ~ div[class^="purify"]
 booli.se###app > main ~ div
-boomin.com##div[data-testid*="cookie-modal"]
 boords.com###__next > .fixed[class*="bottom"]
 boosty.to##div[class*="GdprOffer"]
 bootstrap-cookie-consent.js^
@@ -15689,7 +15687,6 @@ clinic3.ru###agreedBanner
 clinique-veterinaire.fr##.alert, #alert
 clinique.co.uk,clinique.com###bt_notification
 clip-zip.com##.st_notification_wrap
-clipart.me,clipartlogo.com##.navbar-qards
 clipchamp.com##main + div ~ div
 clipper-teas.com##.v--modal-overlay[data-modal="cookie"]
 cliquojeux.com###cook_aff
@@ -16825,7 +16822,6 @@ fabled.com##.alert, #alert
 fachinfo.de##.row.banner
 factmag.com###vf-pop
 factoryberlin.com##.flyntComponent[is*="cookie-optin"]
-factorymarket.de##.header-notification
 factoryoficina.com##.st_notification_wrap
 facultas.at##.bmcookie
 faelectronic.it##body > div[id*="cookie"]
@@ -18577,7 +18573,6 @@ leselupe.de##body > div:not([id]):not([class])
 lesinfos.ma###bottomBar
 lesoriginelles.fr###SITE_ROOT ~ div[data-reactid*="siteAspectsContainer"]
 leszno.pl###cookies
-letgo.hr###container > div
 lethalpass.com##.global-notif
 leti.com##.NoticesBox
 letsdeal.no,letsdeal.se##div[class^="gdpr-panel"]
@@ -19317,7 +19312,6 @@ mu.se##div[data-storage-item*="cookiename"]
 mubert.com##.notification-manager
 mubi.pl##.cookies, header ~ div[aria-label*="Cookie"]
 mudes.org.br##.elementor-popup-modal
-mudrunner-spintires.com###cookies-interface
 muehlenapotheken.de###bg-datenschutz, .icon.cookies.cookies-aktivieren
 muenchen-heilpraktiker-psychotherapie.de##.jtci-block
 muenchen.de##.cookie
@@ -19775,7 +19769,6 @@ oneyeartarget.com###sbox-window, #sbox-overlay
 onleihe.de##.cookie
 online.auktionsverket.se##.ui-widget, .ui-widget-overlay
 online.sberbank.ru##footer > div > div + div
-online24.pt##.clm
 online2pdf.com###privacy_msg
 onlineradiobox.com##.modal--cookies
 onlinesim.ru,onlineszerszam.hu##.cookie
@@ -20231,7 +20224,6 @@ porsche.com##.pocs-legal-disclaimer
 porsche.pl###cookies-modal
 porschebank.at##.statisticsOptBox
 portal.dsv.com###privacy, .privacy
-portal.lanis-system.de##.alert-dismissible
 portaleds.com##body > .cke
 portalento.es##.gaOptIn
 portalinvatamant.ro###terms
@@ -20821,7 +20813,6 @@ salvatti.pl##.configMessages
 salvaunbambino.it##.activebar-container
 salzgitter-ag.com##.sz-meta__cookies-wrap
 samaritans.org###footer ~ div[class*="root"]
-samebug.io###__next > div > .fixed
 samenvoordebuurt.nl##.notification-bar-container
 sammic.fr##.noty_cont, .noty_bar
 sammyspizza.de##.responsiveFooterBar
@@ -20868,7 +20859,6 @@ sberbankdirect.de##.cm
 sbermarket.ru##div[class*="Cookies"]
 sbnation.com###chorus_notifiations
 sbonline.net###footer.tekst
-sbsr.fm##.bl-block[data-bl-name="CokiesWrap"]
 sbt.siemens.com###CookieDiscl
 scad.edu##.consent-footer
 scalemates.com###prv
@@ -22504,7 +22494,6 @@ wallpapershome.com##.cc-dialog
 walmart.ca##.sticky.nav-clickable-padded[role="banner"]
 walserprivatbank.com##.block_consent
 wander-community.de###privacy-bar
-wandermap.net##.messages.temporary
 wannawork.com##.cookie
 wanttoknow.nl###colorbox, #cboxOverlay
 warehouse2.de###disclaimer
@@ -22760,7 +22749,6 @@ xenofit.de##.xenofit-cookiebar
 xentry.daimler.com##.xf-cookie-hint-color
 xfarma.it###overlay
 xg1.li###privacy-footer
-xiao-mi.fr##.uk-position-fixed
 xm.co.uk###cookies-block
 xmlgold.eu##.cookie-window
 xn--30-wka.de###privacy-bar
@@ -22869,7 +22857,6 @@ zend.com##.ui-dialog.ui-widget.ui-widget-content.ui-corner-all.ui-front.ui-dragg
 zenhotels.com##.zen-privacypolicypopup
 zenith.gr###cookies
 zentia.com##.enigmaint_cookie-notice
-zentica-global.com##.gdpr-settings
 zepass.com##.bloc-notifications
 zepsute.pl###overlay_uv, #ov_panel
 zer.gr###emgcookie
@@ -23108,7 +23095,6 @@ zyro.com##.zyro-cookies
 ||heraeus.com/media/system_files/special_applications/heraues_datapolicy$script
 ||heymatic.com/assets/cmp$script
 ||hoffmann-group.com/common/consent$script
-||hogarutil.com/js/cookies.js$script
 ||htmedia.in/analytics-js$script
 ||htmedia.in/analytics-js/dap.js$script
 ||hu-manity.co/hu-banner$script
