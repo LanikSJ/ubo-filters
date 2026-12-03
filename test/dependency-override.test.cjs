@@ -103,9 +103,9 @@ test('tolerant parsing preserves invalid scriptlet', () => {
   assert.equal(RuleParser.generate(parsed), rule);
 });
 
-// Glob override tests (14.0.2) - resolved via AGTree consumer identified as from dead-domains-linter
+// Glob override tests (15.0.0) - resolved via AGTree consumer identified as from dead-domains-linter
 test('glob is pinned to override version', () => {
-  assert.equal(packageJson.overrides.glob, '14.0.2');
+  assert.equal(packageJson.overrides.glob, '15.0.0');
 });
 
 test('glob lockfile entry matches override', () => {
