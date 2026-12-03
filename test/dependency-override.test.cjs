@@ -154,9 +154,9 @@ test('AGTree consumer resolves overridden js-yaml', () => {
   assert.equal(consumerRequire('js-yaml/package.json').version, packageJson.overrides['js-yaml']);
 });
 
-// minimatch override tests (11.0.1) - identified as resolved from glob consumer
+// minimatch override tests (11.0.10) - identified as resolved from glob consumer
 test('minimatch is pinned to override version', () => {
-  assert.equal(packageJson.overrides['minimatch'], '11.0.1');
+  assert.equal(packageJson.overrides['minimatch'], '11.0.10');
 });
 
 test('minimatch lockfile entry matches override', () => {
