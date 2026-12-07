@@ -1,9 +1,9 @@
-! Version: 202611301105
+! Version: 202612071653
 ! Title: Fanboy's Social Blocking List
-! Checksum: ZzhMmB8PtdkZoWspV5vdqw
-! Last modified: 2026-11-30 11:05 UTC
+! Checksum: It_zID5LlT7xi1t61qTg4g
+! Last modified: 2026-12-07 16:53 UTC
 ! Expires: 4 days (update frequency)
-! Commit: adf6da803b3634a8b3d418215ea17109860e428e
+! Commit: de1d17ed9f59c4936d7b4c766a642630cf3f56da
 ! *** easylist:template_header.txt ***
 !
 ! Please report any unblocked adverts or problems
@@ -760,6 +760,7 @@ nbcsports.com#?#p.cms-textAlign-center:has-text(follow NBC Sports)
 newskarnataka.com#?#.elementor-button-wrapper:has-text(Social Media)
 newsroom.ucla.edu#?#.promo-card-muted:has-text(RSS feed)
 nytimes.com#?#.gps-module:has-text(on Google)
+onvista.de#?#.flex.justify-center.gap-4.whitespace-nowrap:has-text(Artikel teilen:)
 openculture.com#?#.execphpwidget:has-text(FREE UPDATES!)
 psypost.org#?#strong:has-text(/Stay informed|Stay on top/)
 qodo.ai#?#.block-single-post__aside-heading:has-text(Share)
