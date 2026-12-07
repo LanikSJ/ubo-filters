@@ -1,7 +1,7 @@
-! Version: 202612071654
+! Version: 202612071716
 ! Title: Ad Shield Filter List
-! Checksum: e9Qxq2VJchGOUEZ7Agkb6w
-! Last modified: 2026-12-07 16:54 UTC
+! Checksum: P3Bf_NmY8mITcoQXU4YGPg
+! Last modified: 2026-12-07 17:16 UTC
 ! Expires: 1 day (update frequency)
 ! Homepage: https://laniksj.github.io/ubo-filters
 ! License: https://opensource.org/licenses/MIT
@@ -924,7 +924,6 @@
 ||yahoolock.com^$third-party
 ||yippeeidle.com^$third-party
 ||youngbonnet.com^$third-party
-||yumhusk.com^$third-party
 ||zebracave.com^$third-party
 ||zebrastorm.com^$third-party
 ||zenithspice.com^$third-party

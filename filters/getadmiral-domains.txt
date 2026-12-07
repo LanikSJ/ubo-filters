@@ -1,7 +1,7 @@
 ! Title: GetAdmiral Domains Filter List
-! Checksum: JLVRN5zOTKhGETnKa7m65A
-! Version: 202612071654
-! Last modified: 2026-12-07 16:54 UTC
+! Checksum: t5Ge6xeczyyCCGFmaFLcQA
+! Version: 202612071716
+! Last modified: 2026-12-07 17:16 UTC
 ! Expires: 1 day (update frequency)
 ! Homepage: https://laniksj.github.io/ubo-filters
 ! License: https://opensource.org/licenses/MIT
@@ -1656,7 +1656,6 @@
 ||zestywire.com^
 ||zigzagcabin.com^
 ||zipperxray.com^
-||zippywind.com^
 ||zipthelake.com^
 ||zlp6s.pw^
 ||zonewedgeshaft.com^
