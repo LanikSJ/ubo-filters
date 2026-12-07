@@ -1,7 +1,7 @@
 ! Title: I Don't Care About Cookies List
-! Checksum: O2i8u3OwM0YlAGvRxSlwDQ
-! Version: 202611302052
-! Last modified: 2026-11-30 20:52 UTC
+! Checksum: 09fCCu4WkrJunpoaHUsgsg
+! Version: 202612071704
+! Last modified: 2026-12-07 17:04 UTC
 ! Expires: 1 day (update frequency)
 ! Homepage: https://laniksj.github.io/ubo-filters
 ! License: https://opensource.org/licenses/MIT
@@ -15681,7 +15681,6 @@ clevertronic.de###js-popup-cookie-block
 clickandtoner.es###beapp_cookies
 clickatell.com##.cookie-show
 clickbus.com.br###footer-policy
-cliente.enerxenia.it##.commons-alert-overlay, .commons-alert-box
 cliffordchance.com###div_cc_cc
 clinic3.ru###agreedBanner
 clinique-veterinaire.fr##.alert, #alert
@@ -17966,7 +17965,6 @@ intersystems.com##.docscookie-notification
 intexty.com##.cookie
 intezer.com##.site-notification-message
 intothegrave.nl##.uk-position-fixed
-intrage.it##.BoxPrivacy
 intu.at##body > form
 intur.com###cookies
 invenglobal.com###ige-cookie-policy
@@ -18980,7 +18978,6 @@ medienportal-sachsen-anhalt.de##.hinweis
 medienzentrumonline.eu##.modal-backdrop
 medischcontact.nl##.cc-popup
 medizinfuchs.at,medizinfuchs.de##.ConsentHint
-medizzine.com##.alerta
 medlibrary.org###cks
 medlon.nl###globalmessage_holder
 medpets.fr##.tw-fixed[ref="cookie-modal"]
@@ -20766,7 +20763,6 @@ runcloud.io##.rc-cookie-banner
 rundfunkbeitrag.de###optInId
 runinmarseille.com,runinreims.com##.confidentialite
 runland.cz###user-info-banner
-runmap.net##.messages.temporary
 rupertusbuch.at##.bmcookie
 rusmeteo.net##.alert-danger.in
 russellscanlan.com###wp-notification
@@ -20965,7 +20961,6 @@ selle-proust.fr##.elementor-popup-modal
 sellmylivestock.com###app > .fixed
 sellpy.com,sellpy.de,sellpy.se##div[name="footerExpander"] + div ~ div:not([style])
 semanticscholar.org##.copyright-banner
-sembella.pl##.rodo
 semper.se##div[class*="CookieContainer"]
 sen360.sn##.alert-dismissible
 send.cz##.cookie-ok
@@ -21082,7 +21077,6 @@ simba-dickie-group.com##.cookie_block
 simba.com.pl###cContainer
 simbrief.com###cookie-settings
 simonly.nl###cookies
-simpelkoken.nl###colorbox, #cboxOverlay
 simplilearn.com##.eu-container, .sticky-footer-gdpr
 simplybook.it###sb_cookies_block
 simplybook.me##.cookies
@@ -21200,7 +21194,6 @@ soft8soft.com##.total-plus-privacy-policy
 softhints.com##.cookie
 softwareag.com###blanket, #popUpDiv
 softwaretested.com###privacy-popup
-soignez-moi.ch##.gdpr-container
 sokkaljobb.hu###SPS_noaccept
 solagrifood.com###ecl
 solaranlagen-portal.com##.cookie-consent-modal
@@ -22315,7 +22308,6 @@ vespa-forum.at###dkmcookie
 vespaonline.de##.footerBar
 vesselfinder.com##.pprem_active
 vestel-germany.de###custom-modal-cookie
-vfl.dk###vcc_container
 vh-polska.pl###cookies__new
 vh1.com##.preventAcceptance
 vi.com###site-content ~ #footerData
@@ -22458,7 +22450,6 @@ vr.se##.banner, #banner
 vrin.fr###Disclaimer
 vrn.de###vrn-cookie
 vrporn.com##.noticepopup
-vrty.org##.usage-notice > strong
 vsemayki.ru###__next > div > section[style*="bottom"]
 vsgamers.es###vs-cookies-policy
 vta.lt##.cooask
@@ -23510,7 +23501,6 @@ zyro.com##.zyro-cookies
 ~lcp.fr,~northernpowergrid.com###cookiesjsr
 ~leboncoin.info,~riverisland.com##.cookie-consent[style]:not(body):not(html):not(.modal)
 ~leirovins.be###cookies-notice
-~lektury.gov.pl,~muziker.at,~muziker.be,~muziker.bg,~muziker.co.uk,~muziker.com,~muziker.cz,~muziker.de,~muziker.ee,~muziker.es,~muziker.fi,~muziker.fr,~muziker.gr,~muziker.hr,~muziker.hu,~muziker.ie,~muziker.it,~muziker.lt,~muziker.lu,~muziker.lv,~muziker.nl,~muziker.nu,~muziker.pl,~muziker.pt,~muziker.ro,~muziker.se,~muziker.si,~muziker.sk,~pro-doma.cz##.cookies-box:not(body):not(html)
 ~lelum.pl,~smartdroid.de###wp-gdpr-cookie-notice-wrap
 ~lelum.pl,~smartdroid.de##amp-consent
 ~leserservice.ch###gdpr-cookie-block
@@ -23548,6 +23538,7 @@ zyro.com##.zyro-cookies
 ~multiplayer.it,~nablawave.com,~repubblica.it,~tomshw.it###iubenda-cs-banner
 ~multiplayer.it,~nablawave.com,~repubblica.it,~tomshw.it###iubenda-cs-banner.iubenda-cs-visible
 ~muziker.at,~muziker.be,~muziker.bg,~muziker.co.uk,~muziker.com,~muziker.cz,~muziker.de,~muziker.ee,~muziker.es,~muziker.fi,~muziker.fr,~muziker.gr,~muziker.hr,~muziker.hu,~muziker.ie,~muziker.it,~muziker.lt,~muziker.lu,~muziker.lv,~muziker.nl,~muziker.nu,~muziker.pl,~muziker.pt,~muziker.ro,~muziker.se,~muziker.si,~muziker.sk##.cookies-backdrop
+~muziker.at,~muziker.be,~muziker.bg,~muziker.co.uk,~muziker.com,~muziker.cz,~muziker.de,~muziker.ee,~muziker.es,~muziker.fi,~muziker.fr,~muziker.gr,~muziker.hr,~muziker.hu,~muziker.ie,~muziker.it,~muziker.lt,~muziker.lu,~muziker.lv,~muziker.nl,~muziker.nu,~muziker.pl,~muziker.pt,~muziker.ro,~muziker.se,~muziker.si,~muziker.sk,~pro-doma.cz##.cookies-box:not(body):not(html)
 ~myrobotcenter.at,~myrobotcenter.co.uk,~myrobotcenter.de##.ec-gtm-cookie-directive
 ~myunidays.com##.c-cookie-banner:not(body):not(html)
 ~myunidays.com##.js-cookie-banner-container
