@@ -1,7 +1,7 @@
-! Version: 202612071654
+! Version: 202612071706
 ! Title: Ad Shield Filter List
-! Checksum: e9Qxq2VJchGOUEZ7Agkb6w
-! Last modified: 2026-12-07 16:54 UTC
+! Checksum: HrDIT99OT_gsp7LWlLZzOQ
+! Last modified: 2026-12-07 17:06 UTC
 ! Expires: 1 day (update frequency)
 ! Homepage: https://laniksj.github.io/ubo-filters
 ! License: https://opensource.org/licenses/MIT
