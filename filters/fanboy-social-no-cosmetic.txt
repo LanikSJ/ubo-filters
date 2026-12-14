@@ -1,9 +1,9 @@
-! Version: 202612071705
+! Version: 202612141653
 ! Title: Fanboy's Social Blocking List
-! Checksum: uUw-ZTDj6eL0MmBEAdrABA
-! Last modified: 2026-12-07 17:05 UTC
+! Checksum: vrURDqenWtQpiXxMeqw_2w
+! Last modified: 2026-12-14 16:53 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 316ff4e1861da829dff1e993c8dc96911ccc7acd
+! Commit: 416ae83f8d969d672da43501237fde9863c9d2eb
 ! *** easylist:template_header.txt ***
 !
 ! Please report any unblocked adverts or problems
