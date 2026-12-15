@@ -1,7 +1,7 @@
 ! Title: I Don't Care About Cookies List
-! Checksum: L4f0Yq42voJbl_riCKAOfQ
-! Version: 202612071716
-! Last modified: 2026-12-07 17:16 UTC
+! Checksum: CJBxC5v0oK4XGG-Uae-yhg
+! Version: 202612150422
+! Last modified: 2026-12-15 04:22 UTC
 ! Expires: 1 day (update frequency)
 ! Homepage: https://laniksj.github.io/ubo-filters
 ! License: https://opensource.org/licenses/MIT
@@ -15154,7 +15154,6 @@ blitzortung.org###topdiv
 blockchainsecurity.services##.infobar
 blocksite.co##.elementor-popup-modal
 blog.bankinter.com###cookies
-blog.mega-energie.fr###cookiesModal
 blog200porcento.com###consent_200
 blog2social.com##.cookie-cover
 blogfree.net##body > .jnote
@@ -16594,7 +16593,6 @@ elisa.fi##.react-navi-ea-cookie-disclaimer, .ea-cookie-disclaimer
 elisaviihde.fi##.ea-cookie-disclaimer
 elkar.eus###cookie_oharra
 ellexgk.cz##.CA
-ello.co##.AppContainer > nav + div
 elnaro.pl###cookie
 eloben.hu##.law-accept
 eloboost24.eu##.cookie
@@ -17195,7 +17193,6 @@ gatestoneinstitute.org##.float-bar
 gateway.one##.alert-info
 gautier.fr###block-lchuser-user-preferences
 gazeo.pl###rodo_accept, #cookies_all
-gazetapraca.pl###overlayJS
 gbaweather.net##.gdpr
 gbif.org###termsOfUse
 gc.ca##.CookieModal
@@ -17417,7 +17414,6 @@ greenpandagames.com##.snackbar
 greenpeace.fr###discreto.banner .consent
 greenpeace.org###cookiePromptCenter,.modal-backdrop
 greentechmedia.com##body > div[style*="transp"]
-grenscorridorn69.nl##.cdk-overlay-container
 greta.shop###paragraph_cookie
 greybox.com###disclaimer
 grezzo.de##body > div[style]
@@ -18641,7 +18637,6 @@ linkgroup.pl###lg_cookies
 linkio.com##.linkio_cookieconsent
 linkmatepr-soritweb.servizienti.it##.normal[eventproxy="isc_HLayout_1"][style*="absolute"]
 linksfraktion-nordsachsen.de##.disclaimer
-linnaleht.ee##.style-wrapper > .ntf-container
 linnunrata.org##body > div:not([id]):not([class])
 linuxcompatible.org##.alert-block
 linuxhandbook.com##.CampaignType--floating
@@ -19210,7 +19205,6 @@ moneymaven.io##.consent-ui
 moneyonline.gr###cookies-shell
 moneytalksnews.com###footer-overlay
 mongars.fr###metacontainer > div:not([id]):not([class])
-monitoring.krakow.pios.gov.pl##.a-footer
 monkey-tie.com###cookiemt
 monolith.xyz###root > main > footer > div:first-child
 monsieur-meuble.com##.cookies
@@ -19691,7 +19685,6 @@ octopusenergy.es##div[data-testid="iconCookies"]
 octopusenergy.it###content ~ div
 octopusev.com##footer ~ div
 octotree.io##.cookie
-odbiory.pl##.uk-position-relative
 odbojka.si###footer_message
 oddo-bhf.com##.durandal-wrapper[data-view*="CookiesSettings"]
 odjechani.com.pl##.guest_warn
@@ -19716,7 +19709,6 @@ ogaming.tv##.navbar-fixed-bottom
 ogrtorino.it###__next > div[data-reactroot] > div[data-reactid] > div[class]
 ogrzewanie-domu.pl###cookie
 ogury.mgr.consensu.org
-ohmydev.pl###__next > [style*="transform"]
 ohra.nl###wrapper-overlay
 ohtuleht.ee##.style-wrapper > .ntf-container
 oi.com.br##.info-bar, #root [class*="BannertContainer"]
@@ -20498,7 +20490,6 @@ raumausbeute.de##.ec-notices
 ravanson.pl##body > div[style*="cookies"]
 ravenind.com##.hello-bar
 rawpixel.com##div[data-test-id="check-cookie-consent"]
-rawranime.tv##.site-news[data-id="acceptcookies"]
 ray-ban.com##.wcs-top-message-container
 raygun.com##.popup-overlay
 rayjetlaser.com##.c-window
@@ -20774,7 +20765,6 @@ rwjf.org##.masthead__message
 ryanair.com##rooms-cookies-policy, .trboModuleContainer, .ryr-cookie-popup
 ryd.one##.xy-consent
 rylko.com##.alert-dismissible
-rymer.org###divzasobu
 rynekzdrowia.pl##.rodo
 ryzerobotics.com##footer > div[class*="pop-up"]
 rzeszow.pl###__next > .fixed
@@ -21077,7 +21067,6 @@ simba-dickie-group.com##.cookie_block
 simba.com.pl###cContainer
 simbrief.com###cookie-settings
 simonly.nl###cookies
-simpelkoken.nl###colorbox, #cboxOverlay
 simplilearn.com##.eu-container, .sticky-footer-gdpr
 simplybook.it###sb_cookies_block
 simplybook.me##.cookies
@@ -22441,7 +22430,6 @@ vouchers.dailyselect.co.uk###privacy, .privacy
 vova.com##.activity-cookie
 voxi.co.uk###root > div[data-reactroot] > div > div[style*="opacity"]
 voxmedia.com###chorus_notifiations
-vpeag.com##.Footer + .BottomLine
 vpnlite.net,vpnunlimitedapp.com##.badge_privacy
 vr-expert.nl##.elementor-popup-modal
 vr-world.com###privacy_policy
@@ -22669,7 +22657,6 @@ wo-ist-greta.de##.disclaimer
 woccu.org###cookie_area
 wodka-gorbatschow.de##.legacy
 wofox.com##.main-privacy-popup
-wohnkonzept.co.at##.ConsentBanner
 wohr.com.au###cookie
 wolfgangkrebs.com##.elementor-popup-modal
 wolframalpha.com###__next > div > section:last-of-type
@@ -22692,7 +22679,6 @@ world4you.com###xtxNavigationOffCookiePolicy
 worldbank.org##.privacy-widget
 worldbookday.com##.section--alert-panel
 worldjournal.com###privacy-agreement
-worldsbiggestchat.com###nomnom
 worthpoint.com##.bannerContainer
 wotinfo.net###coo
 wows-gamer-blog.com###supermag-cookie-ify

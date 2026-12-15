@@ -1,7 +1,7 @@
-! Version: 202612091152
+! Version: 202612150422
 ! Title: Ad Shield Filter List
-! Checksum: 5qfdH-_QQhQwuCogWuDYsA
-! Last modified: 2026-12-09 11:52 UTC
+! Checksum: LZkjWmRwRn77pnqgeSY0rg
+! Last modified: 2026-12-15 04:22 UTC
 ! Expires: 1 day (update frequency)
 ! Homepage: https://laniksj.github.io/ubo-filters
 ! License: https://opensource.org/licenses/MIT
@@ -482,7 +482,6 @@
 ||hencebright.com^$third-party
 ||hencefiner.com^$third-party
 ||hencewafer.com^$third-party
-||heroinepro.com^$third-party
 ||heronbranch.biz^$third-party
 ||heronsunset.com^$third-party
 ||hilllilac.com^$third-party
@@ -604,7 +603,6 @@
 ||meadowwhat.com^$third-party
 ||meanwhilelest.com^$third-party
 ||mechanicallydrug.com^$third-party
-||mehpfftjoy.com^$third-party
 ||merrilyoval.com^$third-party
 ||mildsleepily.com^$third-party
 ||misreportmeh.com^$third-party
@@ -886,7 +884,6 @@
 ||ughapud.com^$third-party
 ||ughjubilantly.com^$third-party
 ||ughlongedge.com^$third-party
-||ughoncenot.com^$third-party
 ||uncoverpilot.com^$third-party
 ||undermeh.com^$third-party
 ||unfreezehuge.com^$third-party
@@ -940,7 +937,6 @@
 ||wingafter.com^$third-party
 ||woodfrost.info^$third-party
 ||woodsunset.com^$third-party
-||wootscratch.com^$third-party
 ||wootvain.com^$third-party
 ||wootwhenonly.com^$third-party
 ||worstcommon.com^$third-party
@@ -948,7 +944,6 @@
 ||yahoolock.com^$third-party
 ||yippeeidle.com^$third-party
 ||youngbonnet.com^$third-party
-||yumhusk.com^$third-party
 ||zebracave.com^$third-party
 ||zebrastorm.com^$third-party
 ||zenithspice.com^$third-party

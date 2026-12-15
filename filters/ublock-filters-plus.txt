@@ -1,7 +1,7 @@
 ! Title: uBlock Filters Plus
-! Checksum: GV-pDliKYnDxqAof27_9xA
-! Version: 202611302053
-! Last modified: 2026-11-30 20:53 UTC
+! Checksum: NNkyhq8KM64RuMDf0M6F2A
+! Version: 202612150422
+! Last modified: 2026-12-15 04:22 UTC
 ! Expires: 1 day (update frequency)
 ! Homepage: https://laniksj.github.io/ubo-filters
 ! License: https://creativecommons.org/licenses/by-sa/4.0/
@@ -282,7 +282,6 @@ _popunder.$document
 _popunder_$document
 _popupunder.$document
 accountkiller.com##[onclick^="trackLinkClick('outbound', 'cancel_removal_link'"]
-animmex.com,noticiasautomotivas.com.br##+js(bab-defuser.js)
 chip.de###sparwelt_cont
 chip.de##[href^="javascript:DSinitDl"]
 cronometer.com##[href*="://mybiosense.com/"]
@@ -312,6 +311,7 @@ netzwelt.de##.ckch
 netzwelt.de##.fi.stcl
 netzwelt.de##DIV#mr[style="width: auto; float: right;"]
 netzwelt.de##DIV[style="text-align: center; padding: 0px; border-color: transparent; cursor: pointer; z-index: 1; height: 205px;"]
+noticiasautomotivas.com.br##+js(bab-defuser.js)
 outlook.live.com##div[class="_n_h"][style*="width: 165px;"]
 outlook.live.com##div[class="_n_h"][style*="width: 305px;"]
 outlook.live.com#$##primaryContainer > div[style*="right: 165px;"] { width: 100% !important; }
@@ -515,4 +515,3 @@ zone_id$important,subdocument,third-party,domain=pornhub.com|redtube.com|redtube
 ||zappos.com^*/uedata?
 ||zerem.*.info^
 ||zerem.*.info^$popup
-||zinturax.com^
