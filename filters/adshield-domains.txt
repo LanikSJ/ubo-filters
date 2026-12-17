@@ -1,7 +1,7 @@
-! Version: 202612161153
+! Version: 202612171743
 ! Title: Ad Shield Filter List
-! Checksum: gfqpKn5modCMb2qEmgDhBg
-! Last modified: 2026-12-16 11:53 UTC
+! Checksum: sFxsx-cd-9vDek9c5zI9CQ
+! Last modified: 2026-12-17 17:43 UTC
 ! Expires: 1 day (update frequency)
 ! Homepage: https://laniksj.github.io/ubo-filters
 ! License: https://opensource.org/licenses/MIT
@@ -295,6 +295,7 @@
 ||cheerfulcanoe.com^$third-party
 ||cheerfulridge.com^$third-party
 ||cheetahmoss.info^$third-party
+||cinchwrap.com^$third-party
 ||classicfern.com^$third-party
 ||classicraven.com^$third-party
 ||classictoast.com^$third-party
@@ -307,6 +308,7 @@
 ||cleverbasin.com^$third-party
 ||cleverdonut.biz^$third-party
 ||cleverdonut.pro^$third-party
+||clothfarm.com^$third-party
 ||cloudyagate.com^$third-party
 ||cloudybakery.com^$third-party
 ||cloudybamboo.com^$third-party
@@ -342,6 +344,7 @@
 ||cougarwind.info^$third-party
 ||coyoteshell.com^$third-party
 ||cramminion.com^$third-party
+||creekwillow.com^$third-party
 ||cricketleaf.com^$third-party
 ||cricketlilac.com^$third-party
 ||cricketridge.me^$third-party
@@ -433,8 +436,11 @@
 ||excitedcanoe.com^$third-party
 ||excitedfarm.com^$third-party
 ||excitedloaf.com^$third-party
+||expertcaterers.com^$third-party
 ||expertminus.com^$third-party
 ||eyelinerfrom.com^$third-party
+||eyepowers.com^$third-party
+||fabdolls.com^$third-party
 ||fabulousbreeze.com^$third-party
 ||fabulousbridge.com^$third-party
 ||fabulousbrook.biz^$third-party
@@ -465,6 +471,7 @@
 ||finecereal.com^$third-party
 ||finecomet.biz^$third-party
 ||finelotus.com^$third-party
+||finerecord.mobi^$third-party
 ||finerecord.org^$third-party
 ||fitlivelywhup.com^$third-party
 ||flameshell.com^$third-party
@@ -510,6 +517,7 @@
 ||giftedlemon.com^$third-party
 ||gladeriver.pro^$third-party
 ||gladlythattoady.com^$third-party
+||glitterpumps.com^$third-party
 ||gloriousacorn.com^$third-party
 ||gloriousalder.com^$third-party
 ||gloriousberry.info^$third-party
@@ -571,6 +579,7 @@
 ||hmphstained.com^$third-party
 ||hmphyuck.com^$third-party
 ||honestlysweetly.com^$third-party
+||horsedrizzle.me^$third-party
 ||howdual.com^$third-party
 ||howduhtable.com^$third-party
 ||howphooey.com^$third-party
@@ -687,7 +696,9 @@
 ||maturequart.com^$third-party
 ||meadowwhat.com^$third-party
 ||meanwhilelest.com^$third-party
+||mercurymouth.com^$third-party
 ||merrilyoval.com^$third-party
+||metrotogether.com^$third-party
 ||mightybead.com^$third-party
 ||mightyraven.me^$third-party
 ||mildsleepily.com^$third-party
@@ -790,6 +801,7 @@
 ||poorlylift.com^$third-party
 ||poppyrimpace.com^$third-party
 ||positiveankle.com^$third-party
+||positivebonnet.info^$third-party
 ||positivebonnet.org^$third-party
 ||positivebrook.com^$third-party
 ||positivecello.com^$third-party
@@ -808,6 +820,7 @@
 ||psstentice.com^$third-party
 ||pssthumidity.com^$third-party
 ||psststernly.com^$third-party
+||psstyakuponfast.com^$third-party
 ||punctualbut.com^$third-party
 ||puzzledrally.com^$third-party
 ||quahowever.com^$third-party
@@ -829,7 +842,6 @@
 ||rainsphere.pro^$third-party
 ||rainstormbloom.com^$third-party
 ||rainviolet.com^$third-party
-||rampfat.com^$third-party
 ||ravenfarm.tech^$third-party
 ||ravenrainbow.com^$third-party
 ||ravenwaterfall.com^$third-party
@@ -941,7 +953,6 @@
 ||splendidanise.com^$third-party
 ||splendidaspen.com^$third-party
 ||splendidlinen.com^$third-party
-||splendidraven.org^$third-party
 ||splendidstone.com^$third-party
 ||splendidwave.com^$third-party
 ||springinure.com^$third-party
@@ -951,7 +962,6 @@
 ||steadycoast.biz^$third-party
 ||steadycoast.pro^$third-party
 ||steadycrayon.com^$third-party
-||steadygarden.org^$third-party
 ||steadygarden.pro^$third-party
 ||steadyglobe.com^$third-party
 ||steadyhelmet.com^$third-party
@@ -1015,7 +1025,6 @@
 ||ughapud.com^$third-party
 ||ughjubilantly.com^$third-party
 ||ughlongedge.com^$third-party
-||uncoverpilot.com^$third-party
 ||undermeh.com^$third-party
 ||unfreezehuge.com^$third-party
 ||uniquebranch.com^$third-party
