@@ -1,9 +1,9 @@
-! Version: 202612141653
+! Version: 202612171742
 ! Title: Fanboy's Social Blocking List
-! Checksum: vrURDqenWtQpiXxMeqw_2w
-! Last modified: 2026-12-14 16:53 UTC
+! Checksum: jHrH5FM6JO4gLgWB89OyLw
+! Last modified: 2026-12-17 17:42 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 416ae83f8d969d672da43501237fde9863c9d2eb
+! Commit: cde4b5c1d2b203bfe3f38e6e27a2298ad300ab7b
 ! *** easylist:template_header.txt ***
 !
 ! Please report any unblocked adverts or problems
@@ -518,7 +518,6 @@
 /shareit.js
 /shareon.iife.js
 /shareon.min.css
-/sharer.js
 /sharethis-buttons.js
 /sharethis.js
 /sharetool.php?
@@ -678,7 +677,6 @@
 @@||ifttt.com^$generichide
 @@||inscience.news/svc/getscript.aspx$script,~third-party
 @@||instagram.com/p/$subdocument,third-party
-@@||jsdelivr.net/npm/sharer.js
 @@||kinogoo.cc/engine/classes/min/index.php$~third-party,xmlhttprequest
 @@||livesicilia.it/wp-content/plugins/digistream/digiplayer/js/videojs-share.min.js?$script,~third-party
 @@||login.kataweb.it^*/sprite-social.png
@@ -908,8 +906,6 @@ yahoo.com#?#.py-\[10px\]:has-text(Add Yahoo on Google)
 ||reddit.com/static/$third-party
 ||revinate.com^$third-party
 ||scoop.it^$third-party
-||sekomums.lv^$third-party
-||share.itraffic.su^$third-party
 ||shareaholic.com^$third-party
 ||sharedcount.com^$third-party
 ||sharethis.com^$third-party
