@@ -1,10 +1,10 @@
 ! Title: I Don't Care About Cookies List
-! Checksum: 1Hq6bfCoMKq3A845DMFztg
-! Version: 202612180040
-! Last modified: 2026-12-18 00:40 UTC
+! Checksum: 8IWtfNbt9h68eMZSrl4mRQ
+! Version: 202612180045
+! Last modified: 2026-12-18 00:45 UTC
 ! Expires: 1 day (update frequency)
 ! Homepage: https://laniksj.github.io/ubo-filters
-! License: https://opensource.org/licenses/MIT
+! License: https://www.gnu.org/licenses/gpl-3.0.html
 !
 ! Description: A mirror of the I Don't Care About Cookies list.
 !
