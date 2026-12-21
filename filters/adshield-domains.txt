@@ -1,7 +1,7 @@
-! Version: 202612171743
+! Version: 202612211740
 ! Title: Ad Shield Filter List
-! Checksum: sFxsx-cd-9vDek9c5zI9CQ
-! Last modified: 2026-12-17 17:43 UTC
+! Checksum: 7MX_cJ5-57Dc4sOneXuBNQ
+! Last modified: 2026-12-21 17:40 UTC
 ! Expires: 1 day (update frequency)
 ! Homepage: https://laniksj.github.io/ubo-filters
 ! License: https://opensource.org/licenses/MIT
@@ -42,7 +42,6 @@
 ||78587924.xyz^$third-party
 ||84302764.xyz^$third-party
 ||abaftcorral.com^$third-party
-||abaftscaly.com^$third-party
 ||abaftwetly.com^$third-party
 ||ablebath.info^$third-party
 ||ablechime.com^$third-party
@@ -220,7 +219,6 @@
 ||brilliantfaronly.com^$third-party
 ||brochureclear.com^$third-party
 ||brooklotus.com^$third-party
-||browseteriyaki.com^$third-party
 ||brrindeed.com^$third-party
 ||bubblygalaxy.com^$third-party
 ||bubblygrain.biz^$third-party
@@ -577,7 +575,6 @@
 ||hmphpeppery.com^$third-party
 ||hmphpointed.com^$third-party
 ||hmphstained.com^$third-party
-||hmphyuck.com^$third-party
 ||honestlysweetly.com^$third-party
 ||horsedrizzle.me^$third-party
 ||howdual.com^$third-party
@@ -724,7 +721,6 @@
 ||naturalotter.me^$third-party
 ||naturaltoast.com^$third-party
 ||nearinasmuch.com^$third-party
-||nearlyfooeyminus.com^$third-party
 ||neatbread.com^$third-party
 ||neatcosmos.com^$third-party
 ||neatpiano.com^$third-party
@@ -1094,7 +1090,6 @@
 ||youngbonnet.com^$third-party
 ||youngcrayon.me^$third-party
 ||youngdawn.com^$third-party
-||yumhusk.com^$third-party
 ||zebracave.com^$third-party
 ||zebrastorm.com^$third-party
 ||zenithspice.com^$third-party
