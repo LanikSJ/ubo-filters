@@ -1,7 +1,7 @@
-! Version: 202612211740
+! Version: 202612230625
 ! Title: Ad Shield Filter List
-! Checksum: 7MX_cJ5-57Dc4sOneXuBNQ
-! Last modified: 2026-12-21 17:40 UTC
+! Checksum: BJVcYP2FlrseIWjb85iOZQ
+! Last modified: 2026-12-23 06:25 UTC
 ! Expires: 1 day (update frequency)
 ! Homepage: https://laniksj.github.io/ubo-filters
 ! License: https://opensource.org/licenses/MIT
@@ -78,6 +78,7 @@
 ||airyfalcon.info^$third-party
 ||airygarden.com^$third-party
 ||airyorchid.com^$third-party
+||alderdesk.site^$third-party
 ||aldersnowflake.com^$third-party
 ||alertbread.me^$third-party
 ||alertcitrus.com^$third-party
@@ -151,6 +152,7 @@
 ||badgerflower.mobi^$third-party
 ||badgerflower.pro^$third-party
 ||badgertulip.com^$third-party
+||bahpfftunder.com^$third-party
 ||balanceddesert.com^$third-party
 ||balancedpasta.info^$third-party
 ||balancedtrail.pro^$third-party
@@ -194,6 +196,8 @@
 ||bouncyridge.com^$third-party
 ||bowlingpish.com^$third-party
 ||bracehow.com^$third-party
+||brambleworks.xyz^$third-party
+||branchdrizzle.me^$third-party
 ||branchflame.com^$third-party
 ||branchorchid.mobi^$third-party
 ||branchwind.info^$third-party
@@ -249,6 +253,7 @@
 ||carefulbasket.com^$third-party
 ||carefulcoffee.info^$third-party
 ||carefulcoffee.org^$third-party
+||carefulorchid.com^$third-party
 ||carefulpearl.com^$third-party
 ||carefultiger.com^$third-party
 ||carefulwater.com^$third-party
@@ -280,6 +285,7 @@
 ||certainradish.com^$third-party
 ||certainsugar.com^$third-party
 ||certainwing.com^$third-party
+||chalkstudio.quest^$third-party
 ||changedadroitharassment.com^$third-party
 ||charmedbook.com^$third-party
 ||charmedoyster.com^$third-party
@@ -297,6 +303,7 @@
 ||classicfern.com^$third-party
 ||classicraven.com^$third-party
 ||classictoast.com^$third-party
+||cleankettle.com^$third-party
 ||cleargarden.me^$third-party
 ||clearjersey.com^$third-party
 ||clearparcel.info^$third-party
@@ -322,6 +329,7 @@
 ||colorfulsunset.com^$third-party
 ||colourpike.com^$third-party
 ||cometaster.com^$third-party
+||cometbamboo.com^$third-party
 ||concretehawk.com^$third-party
 ||conevastly.com^$third-party
 ||content-loader.com^$third-party
@@ -406,6 +414,7 @@
 ||eagleblossom.com^$third-party
 ||eaglequartz.pro^$third-party
 ||easystone.pro^$third-party
+||edge-kit.io^$third-party
 ||eekcelebrate.com^$third-party
 ||efficientbelt.biz^$third-party
 ||efficientbelt.pro^$third-party
@@ -439,6 +448,7 @@
 ||eyelinerfrom.com^$third-party
 ||eyepowers.com^$third-party
 ||fabdolls.com^$third-party
+||fableport.quest^$third-party
 ||fabulousbreeze.com^$third-party
 ||fabulousbridge.com^$third-party
 ||fabulousbrook.biz^$third-party
@@ -453,12 +463,14 @@
 ||fairpiano.com^$third-party
 ||falconcave.com^$third-party
 ||falcondrizzle.mobi^$third-party
+||famousazalea.com^$third-party
 ||famousrabbit.com^$third-party
 ||fancyaster.mobi^$third-party
 ||fancybagel.org^$third-party
 ||fancyotter.info^$third-party
 ||fancyotter.me^$third-party
 ||fernforest.biz^$third-party
+||fernheath.me^$third-party
 ||fernthunder.com^$third-party
 ||fernzenith.com^$third-party
 ||festiveglove.pro^$third-party
@@ -476,7 +488,6 @@
 ||flaxalder.com^$third-party
 ||flaxstar.mobi^$third-party
 ||flaxstar.pro^$third-party
-||flubobble.com^$third-party
 ||fooeyunsung.com^$third-party
 ||forbroken.com^$third-party
 ||formafore.com^$third-party
@@ -515,11 +526,13 @@
 ||giftedlemon.com^$third-party
 ||gladeriver.pro^$third-party
 ||gladlythattoady.com^$third-party
+||glintboard.help^$third-party
 ||glitterpumps.com^$third-party
 ||gloriousacorn.com^$third-party
 ||gloriousalder.com^$third-party
 ||gloriousberry.info^$third-party
 ||gloriousberry.pro^$third-party
+||gloriouscarpet.com^$third-party
 ||gloriousdenim.pro^$third-party
 ||glowinghoney.mobi^$third-party
 ||glowingstream.com^$third-party
@@ -544,6 +557,7 @@
 ||gratefulfinch.com^$third-party
 ||gratefulhill.biz^$third-party
 ||gratefulmeadow.info^$third-party
+||greatboard.info^$third-party
 ||greatchime.mobi^$third-party
 ||greatkitten.biz^$third-party
 ||greatlyamid.com^$third-party
@@ -551,6 +565,7 @@
 ||handybottle.com^$third-party
 ||handykayak.com^$third-party
 ||handyonion.com^$third-party
+||handysphere.info^$third-party
 ||happydonut.org^$third-party
 ||harmfulnow.com^$third-party
 ||healthylark.biz^$third-party
@@ -572,6 +587,7 @@
 ||heronsunset.com^$third-party
 ||hilllilac.com^$third-party
 ||hilllotus.me^$third-party
+||hillspace.pro^$third-party
 ||hmphpeppery.com^$third-party
 ||hmphpointed.com^$third-party
 ||hmphstained.com^$third-party
@@ -602,6 +618,9 @@
 ||joyousbead.biz^$third-party
 ||joyouschalk.com^$third-party
 ||joyouscocoa.com^$third-party
+||joyouspatch.com^$third-party
+||joyouszebra.info^$third-party
+||juniperway.xyz^$third-party
 ||keenalto.com^$third-party
 ||keenlamp.com^$third-party
 ||keennight.com^$third-party
@@ -613,6 +632,7 @@
 ||koalaglade.com^$third-party
 ||lakeacorn.mobi^$third-party
 ||lakeacorn.pro^$third-party
+||lakemoss.info^$third-party
 ||larklilac.com^$third-party
 ||larkocean.com^$third-party
 ||larkthunder.me^$third-party
@@ -625,6 +645,8 @@
 ||libelzowie.com^$third-party
 ||likewiseoff.com^$third-party
 ||lilaccactus.pro^$third-party
+||linenstitch.online^$third-party
+||livelyalmond.com^$third-party
 ||livelycanoe.com^$third-party
 ||livelydonut.biz^$third-party
 ||loader.crosswordsolver.com^$third-party
@@ -666,6 +688,7 @@
 ||loader.woxikon.pt^$third-party
 ||loader.woxikon.ru^$third-party
 ||loader.woxikon.se^$third-party
+||loadwave.io^$third-party
 ||loftilywhup.com^$third-party
 ||lovelyaura.info^$third-party
 ||lovelycoast.pro^$third-party
@@ -674,6 +697,8 @@
 ||lovingmetal.com^$third-party
 ||lovingplant.biz^$third-party
 ||lovingwave.biz^$third-party
+||luckycactus.pro^$third-party
+||lunaform.site^$third-party
 ||m.funandnews.de^$third-party
 ||magicalanswer.com^$third-party
 ||magicalblouse.com^$third-party
@@ -687,6 +712,7 @@
 ||maplecoral.com^$third-party
 ||marblemoss.info^$third-party
 ||marigoldgarden.biz^$third-party
+||marlowdocs.website^$third-party
 ||marmotwillow.me^$third-party
 ||marmotwillow.org^$third-party
 ||marmotwind.com^$third-party
@@ -710,15 +736,20 @@
 ||mooseflower.com^$third-party
 ||moosemist.com^$third-party
 ||mooseviolet.com^$third-party
+||mosscore.xyz^$third-party
 ||mossnight.com^$third-party
 ||mothdesert.com^$third-party
+||motivatenurses.com^$third-party
+||mountainlashes.com^$third-party
 ||mountainmoon.me^$third-party
 ||mountainwillow.pro^$third-party
 ||mountainzenith.mobi^$third-party
 ||mousestone.biz^$third-party
+||musiciandeals.com^$third-party
 ||naturalloaf.pro^$third-party
 ||naturalotter.info^$third-party
 ||naturalotter.me^$third-party
+||naturalstorm.info^$third-party
 ||naturaltoast.com^$third-party
 ||nearinasmuch.com^$third-party
 ||neatbread.com^$third-party
@@ -739,6 +770,7 @@
 ||nobleglove.pro^$third-party
 ||noisilyinstantly.com^$third-party
 ||nopecaptivity.com^$third-party
+||nordpane.xyz^$third-party
 ||norexceptdrug.com^$third-party
 ||nowrampepic.com^$third-party
 ||oncemidst.com^$third-party
@@ -746,14 +778,18 @@
 ||opencello.me^$third-party
 ||openhorse.me^$third-party
 ||openvelvet.pro^$third-party
+||otterdrizzle.com^$third-party
 ||ouchwhere.com^$third-party
 ||owllotus.org^$third-party
 ||owltulip.com^$third-party
 ||ownbricks.com^$third-party
 ||pacevice.com^$third-party
+||page-kit.io^$third-party
+||pagecrate.io^$third-party
 ||palateonce.com^$third-party
 ||palespork.com^$third-party
 ||pandastorm.info^$third-party
+||parrotclover.com^$third-party
 ||parrotflame.com^$third-party
 ||parrotforest.biz^$third-party
 ||parrotforest.info^$third-party
@@ -792,16 +828,19 @@
 ||pleasantpony.com^$third-party
 ||pleasanttulip.com^$third-party
 ||pleasedmad.com^$third-party
+||pocketjotters.com^$third-party
 ||politearch.com^$third-party
 ||politepine.com^$third-party
 ||poorlylift.com^$third-party
 ||poppyrimpace.com^$third-party
+||poshentry.com^$third-party
 ||positiveankle.com^$third-party
 ||positivebonnet.info^$third-party
 ||positivebonnet.org^$third-party
 ||positivebrook.com^$third-party
 ||positivecello.com^$third-party
 ||positivefarm.me^$third-party
+||positivehill.org^$third-party
 ||positivepalm.com^$third-party
 ||positivepond.com^$third-party
 ||possumleaf.com^$third-party
@@ -833,6 +872,7 @@
 ||quitcertify.com^$third-party
 ||rabbitbloom.com^$third-party
 ||rabbitcloud.info^$third-party
+||rabbitplant.com^$third-party
 ||rabbitquartz.com^$third-party
 ||radiantack.com^$third-party
 ||rainsphere.pro^$third-party
@@ -844,6 +884,7 @@
 ||reallywire.com^$third-party
 ||rebuffmealy.com^$third-party
 ||referwhen.com^$third-party
+||reindeeraspen.com^$third-party
 ||reindeermaple.biz^$third-party
 ||reindeermaple.mobi^$third-party
 ||reindeersea.com^$third-party
@@ -882,6 +923,8 @@
 ||scientificfor.com^$third-party
 ||sealotus.info^$third-party
 ||secretnot.com^$third-party
+||seedkeeping.com^$third-party
+||seminarhost.com^$third-party
 ||sharkdrizzle.com^$third-party
 ||sheepplant.com^$third-party
 ||shellleaf.com^$third-party
@@ -891,8 +934,10 @@
 ||shinyalto.mobi^$third-party
 ||shinyalto.pro^$third-party
 ||shinybanjo.pro^$third-party
+||shinybead.info^$third-party
 ||shinybloom.me^$third-party
 ||shinybook.mobi^$third-party
+||shinydawn.com^$third-party
 ||shinysail.com^$third-party
 ||shinyspice.com^$third-party
 ||shootwhy.com^$third-party
@@ -919,6 +964,7 @@
 ||snowflakemoss.org^$third-party
 ||snowplain.biz^$third-party
 ||snowwaterfall.com^$third-party
+||sobersport.com^$third-party
 ||socksince.com^$third-party
 ||softbrass.com^$third-party
 ||softlyextremely.com^$third-party
@@ -932,12 +978,16 @@
 ||soliddream.biz^$third-party
 ||soliddream.org^$third-party
 ||solidhill.pro^$third-party
+||solidjersey.org^$third-party
 ||solidkettle.com^$third-party
 ||solidmeadow.biz^$third-party
 ||solidmeadow.org^$third-party
+||solisnote.study^$third-party
 ||spaceaster.com^$third-party
 ||sparkbeach.me^$third-party
 ||specialbeanie.com^$third-party
+||specialflame.me^$third-party
+||specialflame.mobi^$third-party
 ||specialkayak.com^$third-party
 ||specialllama.com^$third-party
 ||speleologic.com^$third-party
@@ -946,9 +996,11 @@
 ||sphereflower.com^$third-party
 ||spherelilac.com^$third-party
 ||spiceacorn.com^$third-party
+||spikeearrings.com^$third-party
 ||splendidanise.com^$third-party
 ||splendidaspen.com^$third-party
 ||splendidlinen.com^$third-party
+||splendidraven.org^$third-party
 ||splendidstone.com^$third-party
 ||splendidwave.com^$third-party
 ||springinure.com^$third-party
@@ -965,14 +1017,18 @@
 ||stoneaster.com^$third-party
 ||stonepeak.me^$third-party
 ||stonewillow.biz^$third-party
+||stronganise.me^$third-party
 ||strongcork.com^$third-party
 ||stronglark.com^$third-party
 ||strongpasta.com^$third-party
+||suburbantipi.com^$third-party
 ||suddenlyany.com^$third-party
+||sunnybasil.info^$third-party
 ||sunnybutton.me^$third-party
 ||sunnylinen.biz^$third-party
 ||sunnylinen.mobi^$third-party
 ||supafter.com^$third-party
+||superstrollers.com^$third-party
 ||suproderistrai.com^$third-party
 ||surfaceavow.com^$third-party
 ||sweetlark.biz^$third-party
@@ -981,7 +1037,9 @@
 ||sweetmetal.biz^$third-party
 ||sweetradish.biz^$third-party
 ||swiftcedarmeadow.com^$third-party
+||tallowpress.online^$third-party
 ||tamealongpast.com^$third-party
+||terracereads.com^$third-party
 ||thanabaft.com^$third-party
 ||thankfulbelt.com^$third-party
 ||thankfulbucket.biz^$third-party
@@ -1002,12 +1060,15 @@
 ||tornadorainbow.me^$third-party
 ||toucanmaple.biz^$third-party
 ||toucanmaple.pro^$third-party
+||touchywires.com^$third-party
 ||towardmould.com^$third-party
+||tracksunrise.com^$third-party
 ||trailpark.biz^$third-party
 ||trailwind.biz^$third-party
 ||trailwind.info^$third-party
 ||trailwind.me^$third-party
 ||trailwind.pro^$third-party
+||treasurealerts.com^$third-party
 ||trivialblowgun.com^$third-party
 ||tulipaspen.com^$third-party
 ||tulipstone.biz^$third-party
@@ -1021,6 +1082,7 @@
 ||ughapud.com^$third-party
 ||ughjubilantly.com^$third-party
 ||ughlongedge.com^$third-party
+||uncommonpantry.com^$third-party
 ||undermeh.com^$third-party
 ||unfreezehuge.com^$third-party
 ||uniquebranch.com^$third-party
@@ -1035,11 +1097,14 @@
 ||upbeatspring.com^$third-party
 ||upwardlywell.com^$third-party
 ||usefulblock.com^$third-party
+||usefulorchid.com^$third-party
 ||usefulotter.com^$third-party
 ||usefulscarf.com^$third-party
 ||usefulstar.com^$third-party
 ||usefulstream.com^$third-party
 ||vaguemad.com^$third-party
+||velvetrill.xyz^$third-party
+||vervegrid.space^$third-party
 ||verythekit.com^$third-party
 ||video-loads.com^$third-party
 ||videovein.com^$third-party
@@ -1057,6 +1122,9 @@
 ||walrustrail.com^$third-party
 ||walrusviolet.com^$third-party
 ||warmbird.mobi^$third-party
+||warmflag.me^$third-party
+||warmflag.pro^$third-party
+||warmiris.com^$third-party
 ||warmlyanti.com^$third-party
 ||warmrobin.com^$third-party
 ||waterfallalder.com^$third-party
@@ -1065,11 +1133,14 @@
 ||weatherheath.info^$third-party
 ||whaledrizzle.com^$third-party
 ||whatfastfen.com^$third-party
+||whatinstancedeck.com^$third-party
 ||wheretill.com^$third-party
 ||whetheronto.com^$third-party
+||whichbrisk.com^$third-party
 ||whichfreely.com^$third-party
 ||whichtruly.com^$third-party
 ||whichunless.com^$third-party
+||whiteningdream.com^$third-party
 ||whoboring.com^$third-party
 ||whoeverbeyond.com^$third-party
 ||whoeverhow.com^$third-party
@@ -1078,6 +1149,7 @@
 ||willowplain.me^$third-party
 ||windyquaintly.com^$third-party
 ||wingafter.com^$third-party
+||wirecache.io^$third-party
 ||woodfrost.info^$third-party
 ||woodsunset.com^$third-party
 ||wootvain.com^$third-party
@@ -1090,6 +1162,7 @@
 ||youngbonnet.com^$third-party
 ||youngcrayon.me^$third-party
 ||youngdawn.com^$third-party
+||yumhusk.com^$third-party
 ||zebracave.com^$third-party
 ||zebrastorm.com^$third-party
 ||zenithspice.com^$third-party
@@ -1098,6 +1171,7 @@
 ||zestybass.com^$third-party
 ||zestycreek.com^$third-party
 ||zestykayak.com^$third-party
+||zestynight.com^$third-party
 ||zowieamid.com^$third-party
 ||zowiedead.com^$third-party
 ||zowiejump.com^$third-party
