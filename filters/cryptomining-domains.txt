@@ -1,7 +1,7 @@
 ! Title: Crypto Mining Domains Filter List
-! Checksum: zMWeQQlsnskWb4OYEk8Jlw
-! Version: 202611231952
-! Last modified: 2026-11-23 19:52 UTC
+! Checksum: jhq1EUNaMgcKkdzUVhQw6Q
+! Version: 202612281829
+! Last modified: 2026-12-28 18:29 UTC
 ! Expires: 1 day (update frequency)
 ! Homepage: https://laniksj.github.io/ubo-filters
 ! License: https://opensource.org/licenses/MIT
@@ -79,7 +79,6 @@
 ||magi.duinocoin.com^$third-party
 ||mepirtedic.com^$third-party
 ||mine.nahnoji.cz^
-||minergate.com^$third-party
 ||minero-proxy-*.sh^$third-party
 ||minero.cc^$third-party
 ||minexmr.com^$third-party
