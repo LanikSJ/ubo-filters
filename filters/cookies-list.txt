@@ -1,7 +1,7 @@
 ! Title: I Don't Care About Cookies List
-! Checksum: VPD7L2B6Dbb5gPKFbC6GCQ
-! Version: 202612211740
-! Last modified: 2026-12-21 17:40 UTC
+! Checksum: ya7ZvsF-mfKFiiZdkw5fdQ
+! Version: 202612281829
+! Last modified: 2026-12-28 18:29 UTC
 ! Expires: 1 day (update frequency)
 ! Homepage: https://laniksj.github.io/ubo-filters
 ! License: https://www.gnu.org/licenses/gpl-3.0.html
@@ -14496,7 +14496,7 @@ alarabiya.net##.consent, #consent
 alaraby.co.uk##.privacy_prompt
 alarmanlagen-osnabrueck.de###cookieclaim
 alasatakunta.fi##body > div:not([id]):not([class])
-alatest.de,alatest.it,alatest.nl,alatest.no##.identity-noticebar-content
+alatest.it,alatest.no##.identity-noticebar-content
 alba.info###colorbox, #cboxOverlay
 albahotelravenna.it###cookie
 alberabike.fr##.cookies_v16
@@ -14745,7 +14745,6 @@ artsper.com##.ui-pnotify[aria-role*="alert"]
 artuk.org###top-notice
 artwizz.com##.aw2-nav-top-cookie
 arubanetworks.com###aruba_cookie_privacy_popup
-arukhaza.com##body > div:not([id]):not([class])
 arx.pl##.configMessages
 arzttermine.de##.cc_dialog_box
 asap-gmbh.de###cookie
@@ -15577,7 +15576,6 @@ certina.com##.footer-cnil-wr
 cesanta.com##body > div:not([id]):not([class])
 cesifo-group.de###cob
 ceske-sjezdovky.cz##body > form
-cestfrais.fr###cnil, .cnil, #CNIL
 cetelem.es###modalCookies
 cewe-print.de###cookies
 cfainstitute.org###privacyWarning
@@ -19155,7 +19153,6 @@ mmogames.com##.mmogames_cookie_modal
 mmtv.pl###policyInfo
 mnb.hu##.cb01-cookie-bar
 mobidrome.com##.mobidrome-websiteStatisticsOptBox
-mobil-1.nl##.fancybox-container
 mobil.com###fancybox-overlay, #fancybox-wrap
 mobilarena.hu###rules-accept
 mobile.de###mde-consent-modal-container
@@ -19587,7 +19584,6 @@ njuskalo.hr###didomi-host
 nkbv.nl##.cookie
 nkd.com###DIV_1
 nlite.it###system-message, #system-messages, #system-message-container
-noclegi24h.pl##body > div:not([id]):not([class])
 nocowanie.pl###site-navigation ~ div
 node-os.com###westoredata
 nodecheck.io##footer > .fixed-bottom
@@ -21666,7 +21662,6 @@ technologynetworks.com##.base_privacy_policy_notification
 techonthenet.com##.consent, #consent
 techpackmobileandgadgetcover.co.uk##body > .alert:nth-of-type(1)
 techstores.gr###cookie-consent-content
-techvorace.com###tfade, #tlight
 tecnocasa.it##.cookie-status
 tecnolatte.it###page_hider
 tecnun.es###alertbar
@@ -22063,7 +22058,6 @@ tutu.ru##.style__disclaimer
 tuv.com###simplemodal-container, #simplemodal-overlay
 tuvlita.lt##.section.accept
 tuz.pl###for-cookies-container
-tv-sport.de##.rcb-banner
 tv5.ca##.top-alertes
 tv7.com###gsoi-cmp
 tvgids24.nl###cbar

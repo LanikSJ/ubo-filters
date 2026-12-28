@@ -1,7 +1,7 @@
-! Version: 202612230625
+! Version: 202612281829
 ! Title: Ad Shield Filter List
-! Checksum: BJVcYP2FlrseIWjb85iOZQ
-! Last modified: 2026-12-23 06:25 UTC
+! Checksum: _oakGbbQiSejvdOPBnniaA
+! Last modified: 2026-12-28 18:29 UTC
 ! Expires: 1 day (update frequency)
 ! Homepage: https://laniksj.github.io/ubo-filters
 ! License: https://opensource.org/licenses/MIT
@@ -177,7 +177,6 @@
 ||blahunless.com^$third-party
 ||blahwhoever.com^$third-party
 ||blindlyandpfft.com^$third-party
-||blissfullyzebra.com^$third-party
 ||blossomrainbow.pro^$third-party
 ||blossomstorm.com^$third-party
 ||bluebellwillow.com^$third-party
@@ -403,7 +402,6 @@
 ||duhquietly.com^$third-party
 ||duhrawhide.com^$third-party
 ||dwelllestcatch.com^$third-party
-||ea6c0ac4.xyz^$third-party
 ||eachstay.com^$third-party
 ||eagerangle.com^$third-party
 ||eageranise.com^$third-party
@@ -483,7 +481,6 @@
 ||finelotus.com^$third-party
 ||finerecord.mobi^$third-party
 ||finerecord.org^$third-party
-||fitlivelywhup.com^$third-party
 ||flameshell.com^$third-party
 ||flaxalder.com^$third-party
 ||flaxstar.mobi^$third-party
@@ -804,7 +801,6 @@
 ||perfectalto.com^$third-party
 ||perfumedsecret.com^$third-party
 ||pergerbil.com^$third-party
-||perlikewiseamid.com^$third-party
 ||peryuck.com^$third-party
 ||peterabaft.com^$third-party
 ||phewcutlet.com^$third-party
@@ -856,7 +852,6 @@
 ||pssthumidity.com^$third-party
 ||psststernly.com^$third-party
 ||psstyakuponfast.com^$third-party
-||punctualbut.com^$third-party
 ||puzzledrally.com^$third-party
 ||quahowever.com^$third-party
 ||quaigloo.com^$third-party
@@ -1162,7 +1157,6 @@
 ||youngbonnet.com^$third-party
 ||youngcrayon.me^$third-party
 ||youngdawn.com^$third-party
-||yumhusk.com^$third-party
 ||zebracave.com^$third-party
 ||zebrastorm.com^$third-party
 ||zenithspice.com^$third-party
