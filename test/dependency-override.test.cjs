@@ -103,9 +103,9 @@ test('tolerant parsing preserves invalid scriptlet', () => {
   assert.equal(RuleParser.generate(parsed), rule);
 });
 
-// Glob override tests (15.0.0) - resolved via AGTree consumer identified as from dead-domains-linter
+// Glob override tests (15.0.20) - resolved via AGTree consumer identified as from dead-domains-linter
 test('glob is pinned to override version', () => {
-  assert.equal(packageJson.overrides.glob, '15.0.0');
+  assert.equal(packageJson.overrides.glob, '15.0.20');
 });
 
 test('glob lockfile entry matches override', () => {
@@ -127,9 +127,9 @@ test('AGTree consumer resolves overridden glob', () => {
   assert.equal(consumerRequire('glob/package.json').version, packageJson.overrides.glob);
 });
 
-// js-yaml override tests (4.3.2) - identified as resolved via AGTree consumer
+// js-yaml override tests (4.3.3) - identified as resolved via AGTree consumer
 test('js-yaml is pinned to override version', () => {
-  assert.equal(packageJson.overrides['js-yaml'], '4.3.2');
+  assert.equal(packageJson.overrides['js-yaml'], '4.3.3');
 });
 
 test('js-yaml lockfile entry matches override', () => {
@@ -154,9 +154,9 @@ test('AGTree consumer resolves overridden js-yaml', () => {
   assert.equal(consumerRequire('js-yaml/package.json').version, packageJson.overrides['js-yaml']);
 });
 
-// minimatch override tests (11.0.10) - identified as resolved from glob consumer
+// minimatch override tests (11.0.31) - identified as resolved from glob consumer
 test('minimatch is pinned to override version', () => {
-  assert.equal(packageJson.overrides['minimatch'], '11.0.10');
+  assert.equal(packageJson.overrides['minimatch'], '11.0.31');
 });
 
 test('minimatch lockfile entry matches override', () => {
